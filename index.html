@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iqbal - Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            background: rgba(255,255,255,0.95);
+            padding: 40px 20px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+        }
+
+        .name {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 1.3rem;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .contact {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .contact a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .contact a:hover {
+            color: #764ba2;
+            transform: translateY(-2px);
+        }
+
+        .section {
+            background: rgba(255,255,255,0.95);
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-tag {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-align: center;
+            font-weight: 500;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+
+        .projects {
+            display: grid;
+            gap: 20px;
+        }
+
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .project-card:hover {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transform: translateX(10px);
+        }
+
+        .project-title {
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .project-tech {
+            color: #667eea;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .project-link {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .name {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 10px;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="name">Iqbal</h1>
+            <p class="title">
+                <i class="fas fa-code"></i> Full Stack Developer | 
+                <i class="fas fa-paint-brush"></i> UI/UX Designer
+            </p>
+            <div class="contact">
+                <a href="mailto:iqbal@email.com"><i class="fas fa-envelope"></i> iqbal@email.com</a>
+                <a href="tel:+6281234567890"><i class="fas fa-phone"></i> +62 812-3456-7890</a>
+                <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="#"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+        </div>
+
+        <!-- About -->
+        <div class="section">
+            <h2><i class="fas fa-user"></i> Tentang Saya</h2>
+            <p>
+                Full Stack Developer dengan 4+ tahun pengalaman membangun aplikasi web modern. 
+                Passionate dalam menciptakan solusi digital yang scalable dan user-friendly. 
+                Mahir React, Node.js, dan cloud technologies.
+            </p>
+        </div>
+
+        <!-- Skills -->
+        <div class="section">
+            <h2><i class="fas fa-tools"></i> Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">React.js</div>
+                <div class="skill-tag">Node.js</div>
+                <div class="skill-tag">Next.js</div>
+                <div class="skill-tag">Tailwind CSS</div>
+                <div class="skill-tag">MongoDB</div>
+                <div class="skill-tag">PostgreSQL</div>
+                <div class="skill-tag">Docker</div>
+                <div class="skill-tag">AWS</div>
+            </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="section">
+            <h2><i class="fas fa-project-diagram"></i> Proyek Unggulan</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <div class="project-title">E-Commerce Platform - ShopIQ</div>
+                    <div class="project-tech"><i class="fas fa-hashtag"></i> React, Node.js, MongoDB</div>
+                    <a href="#" class="project-link" target="_blank">Live Demo →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-title">Task Management - TaskFlow</div>
+                    <div class="project-tech"><i class="fas fa-hashtag"></i> Next.js, Prisma, PostgreSQL</div>
+                    <a href="#" class="project-link" target="_blank">GitHub →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-title">Portfolio Website</div>
+                    <div class="project-tech"><i class="fas fa-hashtag"></i> HTML, CSS, JavaScript</div>
+                    <a href="#" class="project-link" target="_blank">Lihat Website →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="section">
+            <h2><i class="fas fa-briefcase"></i> Pengalaman</h2>
+            <div style="margin-top: 15px;">
+                <strong>PT. TechSolution Indonesia</strong> | Senior Full Stack Developer (2022-Sekarang)
+                <br><small>E-commerce platform 100K+ users</small>
+            </div>
+            <div style="margin-top: 15px;">
+                <strong>Startup XYZ</strong> | Full Stack Developer (2020-2021)
+                <br><small>Inventory management system</small>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
